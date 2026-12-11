@@ -1,0 +1,24 @@
+{
+ "updatedAt": "2026-12-11T22:19:00.615Z",
+ "companies": [
+  "005930",
+  "000660",
+  "005380",
+  "035420"
+ ],
+ "sources": {
+  "krxListed": "error",
+  "dart": "ok",
+  "customs": "ok",
+  "ecos": "ok",
+  "dataGoPrice": "used",
+  "naverNews": "used"
+ },
+ "errors": [
+  "KRX상장종목: HTTP 400 https://apis.data.go.kr/1160100/service/GetKrxListedInfoService/getItemInfo — { \"OpenAPI_ServiceResponse\": { \"cmmMsgHeader\": { \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\", \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\", \"returnReasonCode\": \"12\" } } }",
+  "005930 주식시세: HTTP 400 https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo — { \"OpenAPI_ServiceResponse\": { \"cmmMsgHeader\": { \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\", \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\", \"returnReasonCode\": \"12\" } } }",
+  "000660 주식시세: HTTP 400 https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo — { \"OpenAPI_ServiceResponse\": { \"cmmMsgHeader\": { \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\", \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\", \"returnReasonCode\": \"12\" } } }",
+  "005380 주식시세: HTTP 400 https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo — { \"OpenAPI_ServiceResponse\": { \"cmmMsgHeader\": { \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\", \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\", \"returnReasonCode\": \"12\" } } }",
+  "035420 주식시세: HTTP 400 https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo — { \"OpenAPI_ServiceResponse\": { \"cmmMsgHeader\": { \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\", \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\", \"returnReasonCode\": \"12\" } } }"
+ ]
+}
